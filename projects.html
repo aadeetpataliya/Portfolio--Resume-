@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selected Projects | Aadeet Pataliya</title>
+
+  <meta name="description"
+    content="A curated showcase of web applications, editorial platforms, and software systems designed and engineered by Aadeet Pataliya.">
+  <meta name="keywords"
+    content="Aadeet Pataliya, Projects, Portfolio, Web Development, Software Engineer, Full-Stack, AI, Systems">
+  <meta name="author" content="Aadeet Pataliya">
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Google Fonts: Inter & Instrument Serif -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .projects-page-hero {
+      padding-top: clamp(7rem, 12vw, 10rem);
+      padding-bottom: clamp(2rem, 4vw, 3.5rem);
+      border-bottom: 1px solid var(--border-subtle);
+      margin-bottom: clamp(2.5rem, 5vw, 4rem);
+    }
+    .projects-page-nav {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+    .projects-back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      padding: 0.5rem 1rem;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.02);
+      transition: all var(--transition-fast);
+    }
+    .projects-back-btn:hover {
+      color: var(--text-primary);
+      border-color: var(--border-medium);
+      background: rgba(255, 255, 255, 0.07);
+      transform: translateX(-2px);
+    }
+    .projects-page-title {
+      font-size: clamp(2.8rem, 6.5vw, 5.5rem);
+      font-weight: 900;
+      letter-spacing: -0.04em;
+      line-height: 1.02;
+      text-transform: uppercase;
+      color: var(--text-primary);
+      margin-bottom: 1.25rem;
+    }
+    .projects-page-desc {
+      font-size: clamp(1.05rem, 1.8vw, 1.3rem);
+      color: var(--text-secondary);
+      max-width: 65ch;
+      line-height: 1.6;
+    }
+    .projects-main-content {
+      padding-bottom: clamp(4rem, 8vw, 7rem);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header / Navigation -->
+  <header class="header-wrapper" id="headerWrapper">
+    <nav class="navbar" aria-label="Main Navigation">
+      <div class="nav-brand">
+        <a href="index.html#hero" class="brand-logo" id="brandLogo">
+          AADEET
+        </a>
+      </div>
+
+      <!-- Live Clock Display -->
+      <div class="nav-time-widget" id="liveTimeWidget" title="Local live time">
+        <span id="liveTimeClock">00:00:00</span>
+        <span id="liveTimeTz">LOCAL</span>
+      </div>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links" id="desktopNavLinks">
+        <li><a href="projects.html" class="nav-link active">Projects</a></li>
+        <li><a href="index.html#about" class="nav-link">About</a></li>
+        <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+        <li><a href="index.html#hardwareConsoleSection" class="nav-link">Terminal</a></li>
+      </ul>
+
+      <!-- Status Pill -->
+      <a href="index.html#contact" class="nav-status-pill" id="navStatusPill">
+        <span>Available for Work</span>
+      </a>
+
+      <!-- Mobile Hamburger Button -->
+      <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <nav class="mobile-drawer-links">
+      <a href="index.html#hero" class="mobile-link">Home</a>
+      <a href="projects.html" class="mobile-link active">Projects</a>
+      <a href="index.html#about" class="mobile-link">About &amp; Résumé</a>
+      <a href="index.html#contact" class="mobile-link">Contact</a>
+      <a href="index.html#hardwareConsoleSection" class="mobile-link">Console Terminal</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- PAGE HERO -->
+    <section class="projects-page-hero">
+      <div class="container">
+        <div class="projects-page-nav">
+          <a href="index.html" class="projects-back-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M19 12H5M12 19l-7-7 7-7"/>
+            </svg>
+            <span>Back to Portfolio</span>
+          </a>
+        </div>
+        <div class="section-tag">
+          <span class="section-tag-dot"></span>
+          <span>01 // Selected Work Archive</span>
+        </div>
+        <h1 class="projects-page-title">Selected Projects</h1>
+        <p class="projects-page-desc">
+          An extensive collection of production applications, editorial platforms, and scalable digital systems engineered with deep attention to typography, interaction design, and technical performance.
+        </p>
+      </div>
+    </section>
+
+    <!-- MAIN PROJECTS SECTION -->
+    <section class="projects-main-content" id="work">
+      <div class="container">
+
+        <!-- Filter Controls -->
+        <div class="work-controls">
+          <div class="filter-pills" id="workFilterPills">
+            <button class="filter-pill active" data-filter="all">All</button>
+            <button class="filter-pill" data-filter="fullstack">Full-Stack</button>
+            <button class="filter-pill" data-filter="interaction">Interaction &amp; Web</button>
+            <button class="filter-pill" data-filter="ai">AI &amp; Systems</button>
+          </div>
+          <div class="work-count-text">
+            <span id="projectCountDisplay">6</span> Projects
+          </div>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid" id="projectsGrid">
+
+          <!-- Project 1: KYROS AI -->
+          <article class="project-card" data-category="ai fullstack">
+            <div class="project-media-wrapper">
+              <span class="project-media-badge">AI Platform</span>
+              <img
+                src="https://framerusercontent.com/images/iDWqKgoesi3cnPNsTyi54KIwVY.jpg?scale-down-to=1024&width=1600&height=1200"
+                alt="KYROS AI Project Showcase" class="project-media-img" loading="lazy"
+                onerror="this.onerror=null; this.src='img/project-showcase.svg';">
+            </div>
+            <div class="project-body">
+              <div class="project-header-row">
+                <span class="project-category">Creative Direction &bull; AI</span>
+                <span class="project-category">2026</span>
+              </div>
+              <h3 class="project-title">KYROS AI</h3>
+              <p class="project-desc">
+                A high-performance digital landing page and dashboard engineered to turn complex automated AI pipelines
+                into an intuitive, visually captivating web experience.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">React</span>
+                <span class="project-tag">TypeScript</span>
+                <span class="project-tag">Tailwind</span>
+                <span class="project-tag">AI Workflows</span>
+              </div>
+              <div class="project-footer-row">
+                <a href="index.html#contact" class="project-link-btn">
+                  <span>Explore Demo</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M7 17L17 7M17 7H7M17 7V17" />
+                  </svg>
+                </a>
+                <button class="project-case-btn" data-project="kyros">View Case Study</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: NOIRI -->
+          <article class="project-card" data-category="interaction">
+            <div class="project-media-wrapper">
+              <span class="project-media-badge">Media Platform</span>
+              <img
+                src="https://framerusercontent.com/images/d6yYXVlzi8KC6ok8OkGppmhogkc.jpg?scale-down-to=1024&width=1600&height=1200"
+                alt="NOIRI Project Showcase" class="project-media-img" loading="lazy"
+                onerror="this.onerror=null; this.src='img/project-showcase.svg';">
+            </div>
+            <div class="project-body">
+              <div class="project-header-row">
+                <span class="project-category">Framer Development &bull; WebGL</span>
+                <span class="project-category">2026</span>
+              </div>
+              <h3 class="project-title">NOIRI</h3>
+              <p class="project-desc">
+                An editorial digital showcase engineered to highlight cinematic media through seamless interactions,
+                zero layout shifts, and high-performance dark layouts.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">Editorial</span>
+                <span class="project-tag">WebGL</span>
+                <span class="project-tag">Framer Motion</span>
+                <span class="project-tag">Performance</span>
+              </div>
+              <div class="project-footer-row">
+                <a href="index.html#contact" class="project-link-btn">
+                  <span>Explore Demo</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M7 17L17 7M17 7H7M17 7V17" />
+                  </svg>
+                </a>
+                <button class="project-case-btn" data-project="noiri">View Case Study</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: DELANE -->
+          <article class="project-card" data-category="fullstack">
+            <div class="project-media-wrapper">
+              <span class="project-media-badge">Design System</span>
+              <img
+                src="https://framerusercontent.com/images/G0CRzye9FjV4o6F7ppdnuGcMg.jpg?scale-down-to=1024&width=1600&height=1200"
+                alt="DELANE Project Showcase" class="project-media-img" loading="lazy"
+                onerror="this.onerror=null; this.src='img/project-showcase.svg';">
+            </div>
+            <div class="project-body">
+              <div class="project-header-row">
+                <span class="project-category">Framer Development &bull; Systems</span>
+                <span class="project-category">2025</span>
+              </div>
+              <h3 class="project-title">DELANE</h3>
+              <p class="project-desc">
+                A high-contrast editorial portfolio engineered to present creative work through bold typography,
+                responsive grid containers, and dynamic headless CMS integrations.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">Next.js</span>
+                <span class="project-tag">GraphQL</span>
+                <span class="project-tag">Headless CMS</span>
+                <span class="project-tag">Design System</span>
+              </div>
+              <div class="project-footer-row">
+                <a href="index.html#contact" class="project-link-btn">
+                  <span>Explore Demo</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M7 17L17 7M17 7H7M17 7V17" />
+                  </svg>
+                </a>
+                <button class="project-case-btn" data-project="delane">View Case Study</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: SONI -->
+          <article class="project-card" data-category="interaction">
+            <div class="project-media-wrapper">
+              <span class="project-media-badge">Experimental</span>
+              <img
+                src="https://framerusercontent.com/images/KVEunPOIGKWk8YvsVQJu3ba4I.webp?scale-down-to=1024&width=1200&height=900"
+                alt="SONI Project Showcase" class="project-media-img" loading="lazy"
+                onerror="this.onerror=null; this.src='img/project-showcase.svg';">
+            </div>
+            <div class="project-body">
+              <div class="project-header-row">
+                <span class="project-category">Spatial Design &bull; Archive</span>
+                <span class="project-category">2025</span>
+              </div>
+              <h3 class="project-title">SONI ARCHIVE</h3>
+              <p class="project-desc">
+                An experimental editorial archive exploring spatial rhythm and visual balance through organic,
+                responsive grid layouts with custom fluid breakpoint containers.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">Spatial Layout</span>
+                <span class="project-tag">Creative Coding</span>
+                <span class="project-tag">Framer</span>
+                <span class="project-tag">CSS Grid</span>
+              </div>
+              <div class="project-footer-row">
+                <a href="index.html#contact" class="project-link-btn">
+                  <span>Explore Demo</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M7 17L17 7M17 7H7M17 7V17" />
+                  </svg>
+                </a>
+                <button class="project-case-btn" data-project="soni">View Case Study</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: PINE VALLEY -->
+          <article class="project-card" data-category="fullstack">
+            <div class="project-media-wrapper">
+              <span class="project-media-badge">E-Commerce</span>
+              <img
+                src="https://framerusercontent.com/images/oEx0k4kPs6XTa8utbGgqH41zdY.webp?scale-down-to=1024&width=1200&height=900"
+                alt="PINE VALLEY Project Showcase" class="project-media-img" loading="lazy"
+                onerror="this.onerror=null; this.src='img/project-showcase.svg';">
+            </div>
+            <div class="project-body">
+              <div class="project-header-row">
+                <span class="project-category">Full-Stack &bull; Booking Engine</span>
+                <span class="project-category">2025</span>
+              </div>
+              <h3 class="project-title">PINE VALLEY</h3>
+              <p class="project-desc">
+                A serene digital experience designed for luxury retreats, combining rich natural visuals with seamless
+                reservation flows, payment integrations, and stateful checkout.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">Node.js</span>
+                <span class="project-tag">Stripe API</span>
+                <span class="project-tag">PostgreSQL</span>
+                <span class="project-tag">Interactive UI</span>
+              </div>
+              <div class="project-footer-row">
+                <a href="index.html#contact" class="project-link-btn">
+                  <span>Explore Demo</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M7 17L17 7M17 7H7M17 7V17" />
+                  </svg>
+                </a>
+                <button class="project-case-btn" data-project="pinevalley">View Case Study</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6: YUMIKO -->
+          <article class="project-card" data-category="interaction">
+            <div class="project-media-wrapper">
+              <span class="project-media-badge">Boutique Web</span>
+              <img
+                src="https://framerusercontent.com/images/L1Ke6mfZEf5Fnua2S5rKIsl1A.webp?scale-down-to=1024&width=896&height=1200"
+                alt="YUMIKO Project Showcase" class="project-media-img" loading="lazy"
+                onerror="this.onerror=null; this.src='img/project-showcase.svg';">
+            </div>
+            <div class="project-body">
+              <div class="project-header-row">
+                <span class="project-category">Web Design &bull; Identity</span>
+                <span class="project-category">2024</span>
+              </div>
+              <h3 class="project-title">YUMIKO</h3>
+              <p class="project-desc">
+                An intimate digital showcase designed for boutique studios, pairing warm editorial typography with
+                seamless interactive gallery experiences and fluid motion.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">UI/UX</span>
+                <span class="project-tag">Typography</span>
+                <span class="project-tag">Micro-Interactions</span>
+                <span class="project-tag">Branding</span>
+              </div>
+              <div class="project-footer-row">
+                <a href="index.html#contact" class="project-link-btn">
+                  <span>Explore Demo</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M7 17L17 7M17 7H7M17 7V17" />
+                  </svg>
+                </a>
+                <button class="project-case-btn" data-project="yumiko">View Case Study</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top-row">
+        <div class="footer-brand">AADEET PATALIYA</div>
+        <a href="projects.html#work" class="footer-back-to-top" id="backToTopBtn">
+          <span>Back to Top</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M12 19V5M5 12l7-7 7 7" />
+          </svg>
+        </a>
+      </div>
+
+      <div class="footer-bottom-row">
+        <div>&copy; <span id="currentYear">2026</span> Aadeet Pataliya. All rights reserved.</div>
+        <div class="footer-nav-links">
+          <a href="privacy.html" class="footer-nav-link">Privacy Policy</a>
+          <span class="footer-nav-sep">&bull;</span>
+          <a href="terms.html" class="footer-nav-link">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CASE STUDY MODAL -->
+  <div class="modal-overlay" id="infoModal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-container">
+      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close modal">&times;</button>
+      <div class="modal-content-area" id="modalContentArea">
+        <!-- Injected via JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- JavaScript Application Entry -->
+  <script src="js/app.js"></script>
+</body>
+
+</html>

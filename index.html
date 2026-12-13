@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aadeet Pataliya | Digital Designer &amp; Software Engineer</title>
+
+  <meta name="description"
+    content="Aadeet Pataliya is a software engineer and web developer building scalable applications, clean interfaces, and robust digital systems.">
+  <meta name="keywords"
+    content="Aadeet Pataliya, Portfolio, Resume, Software Engineer, Digital Designer, Frontend Developer, Web Development">
+  <meta name="author" content="Aadeet Pataliya">
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aadeet Pataliya | Digital Designer &amp; Software Engineer">
+  <meta property="og:description"
+    content="Aadeet Pataliya is a software engineer and web developer building scalable applications, clean interfaces, and robust digital systems.">
+  <meta property="og:image" content="https://framerusercontent.com/images/VYJigXwBBrBXCHZCwI3VUpvsSi8.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Google Fonts: Inter & Instrument Serif -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Header / Navigation -->
+  <header class="header-wrapper" id="headerWrapper">
+    <nav class="navbar" aria-label="Main Navigation">
+      <div class="nav-brand">
+        <a href="#hero" class="brand-logo" id="brandLogo">
+          AADEET
+        </a>
+      </div>
+
+      <!-- Live Clock Display -->
+      <div class="nav-time-widget" id="liveTimeWidget" title="Local live time">
+        <span id="liveTimeClock">00:00:00</span>
+        <span id="liveTimeTz">LOCAL</span>
+      </div>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links" id="desktopNavLinks">
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#hardwareConsoleSection" class="nav-link">Terminal</a></li>
+      </ul>
+
+      <!-- Status Pill -->
+      <a href="#contact" class="nav-status-pill" id="navStatusPill">
+        <span>Available for Work</span>
+      </a>
+
+      <!-- Mobile Hamburger Button -->
+      <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <nav class="mobile-drawer-links">
+      <a href="#hero" class="mobile-link">Home</a>
+      <a href="projects.html" class="mobile-link">Projects</a>
+      <a href="#about" class="mobile-link">About &amp; Résumé</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+      <a href="#hardwareConsoleSection" class="mobile-link">Console Terminal</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-content">
+        <!-- Top Metadata Row -->
+        <div class="hero-top-row">
+          <div class="hero-role-badge">
+            <span>[ 00 // DIGITAL DESIGNER &amp; ENGINEER ]</span>
+          </div>
+          <div class="hero-availability">
+            <span>Based Worldwide &bull; Open for Select Opportunities</span>
+          </div>
+        </div>
+
+        <!-- Giant Headline -->
+        <div class="hero-title-container">
+          <h1 class="hero-title" id="heroTitle">
+            <span>A</span><span>A</span><span>D</span><span>E</span><span>E</span><span>T</span>
+          </h1>
+        </div>
+
+        <!-- Lead Description & Actions -->
+        <div class="hero-bottom-grid">
+          <p class="hero-lead-text">
+            I’m <strong>Aadeet Pataliya</strong>, a software engineer and web developer building scalable web
+            applications, clean editorial interfaces, and performant digital systems.
+          </p>
+
+          <div class="hero-action-group">
+            <a href="#contact" class="btn btn-primary" id="heroContactCta">
+              <span>Let's Talk</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M7 17L17 7M17 7H7M17 7V17" />
+              </svg>
+            </a>
+            <button class="btn btn-secondary" id="heroResumeModalBtn">
+              <span>View Résumé</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+                <line x1="16" y1="13" x2="8" y2="13" />
+                <line x1="16" y1="17" x2="8" y2="17" />
+                <polyline points="10 9 9 9 8 9" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK PREVIEW / LINK TO DEDICATED PROJECTS PAGE -->
+    <section class="section" id="work" style="padding-top: clamp(2rem, 4vw, 3rem);">
+      <div class="container">
+        <div class="section-heading-wrapper" style="margin-bottom: 2rem;">
+          <div class="section-tag">
+            <span class="section-tag-dot"></span>
+            <span>01 // Selected Work</span>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1.5rem;">
+            <div>
+              <h2 class="section-title" style="margin-bottom: 0.5rem;">Selected Projects</h2>
+              <p class="section-subtitle" style="margin-bottom: 0;">
+                A curated selection of software systems, web applications, and editorial interactive platforms.
+              </p>
+            </div>
+            <a href="projects.html" class="btn btn-primary" style="align-self: flex-start;">
+              <span>Explore All Projects</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M7 17L17 7M17 7H7M17 7V17" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Featured Projects Teaser Grid -->
+        <div class="projects-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+          <!-- Featured 1: KYROS AI -->
+          <article class="project-card">
+            <div class="project-media-wrapper">
+              <span class="project-media-badge">AI Platform</span>
+              <img
+                src="https://framerusercontent.com/images/iDWqKgoesi3cnPNsTyi54KIwVY.jpg?scale-down-to=1024&width=1600&height=1200"
+                alt="KYROS AI Project Showcase" class="project-media-img" loading="lazy"
+                onerror="this.onerror=null; this.src='img/project-showcase.svg';">
+            </div>
+            <div class="project-body">
+              <div class="project-header-row">
+                <span class="project-category">Creative Direction &bull; AI</span>
+                <span class="project-category">2026</span>
+              </div>
+              <h3 class="project-title">KYROS AI</h3>
+              <p class="project-desc">
+                A high-performance digital landing page and dashboard engineered to turn complex automated AI pipelines into an intuitive, visually captivating web experience.
+              </p>
+              <div class="project-footer-row" style="margin-top: auto;">
+                <a href="projects.html" class="project-link-btn">
+                  <span>View Project Details</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M7 17L17 7M17 7H7M17 7V17" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Featured 2: NOIRI -->
+          <article class="project-card">
+            <div class="project-media-wrapper">
+              <span class="project-media-badge">Media Platform</span>
+              <img
+                src="https://framerusercontent.com/images/d6yYXVlzi8KC6ok8OkGppmhogkc.jpg?scale-down-to=1024&width=1600&height=1200"
+                alt="NOIRI Project Showcase" class="project-media-img" loading="lazy"
+                onerror="this.onerror=null; this.src='img/project-showcase.svg';">
+            </div>
+            <div class="project-body">
+              <div class="project-header-row">
+                <span class="project-category">Framer Development &bull; WebGL</span>
+                <span class="project-category">2026</span>
+              </div>
+              <h3 class="project-title">NOIRI</h3>
+              <p class="project-desc">
+                An editorial digital showcase engineered to highlight cinematic media through seamless interactions, zero layout shifts, and high-performance dark layouts.
+              </p>
+              <div class="project-footer-row" style="margin-top: auto;">
+                <a href="projects.html" class="project-link-btn">
+                  <span>View Project Details</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M7 17L17 7M17 7H7M17 7V17" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div style="margin-top: 2.5rem; text-align: center;">
+          <a href="projects.html" class="btn btn-secondary" style="display: inline-flex; width: auto;">
+            <span>Browse Full Project Archive (6 Projects)</span>
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M7 17L17 7M17 7H7M17 7V17" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT & INTERACTIVE RÉSUMÉ SECTION -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading-wrapper">
+          <div class="section-tag">
+            <span class="section-tag-dot"></span>
+            <span>02 // About &amp; Résumé</span>
+          </div>
+          <h2 class="section-title">Background &amp; Expertise</h2>
+          <p class="section-subtitle">
+            Bridging the gap between engineering rigor and refined design aesthetics.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left Column: Biography -->
+          <div class="about-intro-col">
+            <h3 class="about-bio-statement">
+              I’m a digital designer and software engineer focused on turning ideas into clear, engaging, and
+              high-performance web products.
+            </h3>
+            <p class="about-bio-text">
+              Focused on crafting thoughtful digital experiences, scalable frontend architectures, and high-impact web
+              products with structured systems thinking and purposeful interaction design.
+            </p>
+            <p class="about-bio-text">
+              Passionate about bridging visual design and engineering rigor. Experience and background documentation are
+              currently being finalized.
+            </p>
+          </div>
+
+          <!-- Right Column: Quick Facts & Profiles -->
+          <div class="about-quick-card" style="align-self: start;">
+            <div class="about-quick-row">
+              <span class="about-quick-label">Location</span>
+              <span class="about-quick-value">Remote &bull; Worldwide</span>
+            </div>
+            <div class="about-quick-row">
+              <span class="about-quick-label">Core Focus</span>
+              <span class="about-quick-value">Full-Stack &bull; Creative Frontend &bull; Systems</span>
+            </div>
+            <div class="thibaut-card-actions">
+              <a href="https://x.com/AadeetPataliya" target="_blank" rel="noopener noreferrer" class="btn-card-secondary">
+                <span>Twitter / X</span> &UpperRightArrow;
+              </a>
+              <a href="https://www.linkedin.com/in/aadeet-pataliya-198976343/" target="_blank" rel="noopener noreferrer" class="btn-card-secondary">
+                <span>LinkedIn</span> &UpperRightArrow;
+              </a>
+              <a href="https://www.instagram.com/aadeetpataliya/" target="_blank" rel="noopener noreferrer" class="btn-card-secondary">
+                <span>Instagram</span> &UpperRightArrow;
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-heading-wrapper">
+          <div class="section-tag">
+            <span class="section-tag-dot"></span>
+            <span>03 // Get In Touch</span>
+          </div>
+          <h2 class="section-title">LET'S TALK</h2>
+          <p class="section-subtitle">
+            Have a project in mind or looking for an engineer? Reach out directly or send a detailed brief below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left Column: Big Headline & Info -->
+          <div class="contact-info-col">
+            <h3
+              style="font-size: clamp(1.8rem, 3.5vw, 2.8rem); font-weight: 800; text-transform: uppercase; letter-spacing: -0.03em;">
+              Send a Detailed Brief
+            </h3>
+            <p class="contact-intro-text">
+              Prefer filling out a structured form? Tell me about your requirements, project scope, budget, and target
+              launch date.
+            </p>
+
+            <!-- Quick Email Copy Box -->
+            <div class="email-copy-box">
+              <span class="email-copy-text" id="emailAddressText">aadeetpataliyab@gmail.com</span>
+              <button class="email-copy-btn" id="copyEmailBtn" aria-label="Copy email address">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                </svg>
+                <span>Copy</span>
+              </button>
+            </div>
+
+            <!-- Meta details -->
+            <div class="contact-meta-list">
+              <div class="contact-meta-item">
+                <span>Location:</span>
+                <strong>Available Worldwide (Remote / Hybrid)</strong>
+              </div>
+              <div class="contact-meta-item">
+                <span>Response Time:</span>
+                <strong>Usually within 24 hours</strong>
+              </div>
+              <div class="contact-meta-item">
+                <span>Status:</span>
+                <strong style="color: var(--text-primary);">Currently taking new clients</strong>
+              </div>
+            </div>
+
+            <!-- Social Links -->
+            <div class="social-links-row">
+              <a href="https://github.com/aadeetpataliya" target="_blank" rel="noopener noreferrer"
+                class="social-link-pill">GitHub &UpperRightArrow;</a>
+              <a href="https://www.linkedin.com/in/aadeet-pataliya-198976343/" target="_blank"
+                rel="noopener noreferrer" class="social-link-pill">LinkedIn &UpperRightArrow;</a>
+              <a href="https://x.com/AadeetPataliya" target="_blank" rel="noopener noreferrer"
+                class="social-link-pill">X &UpperRightArrow;</a>
+              <a href="https://www.instagram.com/aadeetpataliya/" target="_blank" rel="noopener noreferrer"
+                class="social-link-pill">Instagram &UpperRightArrow;</a>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Contact Form -->
+          <div class="contact-form-wrapper">
+            <form class="contact-form" id="contactForm">
+              <div class="form-group">
+                <label for="contactName" class="form-label">Your Name</label>
+                <input type="text" id="contactName" name="name" class="form-input" placeholder="e.g. Alex Morgan"
+                  required>
+              </div>
+
+              <div class="form-group">
+                <label for="contactEmail" class="form-label">Email Address</label>
+                <input type="email" id="contactEmail" name="email" class="form-input" placeholder="alex@company.com"
+                  required>
+              </div>
+
+              <!-- Project Type Chips -->
+              <div class="form-group">
+                <label class="form-label">Project Type</label>
+                <div class="form-chips-group" id="projectTypeChips">
+                  <span class="form-chip selected" data-value="Web Design">Web Design</span>
+                  <span class="form-chip" data-value="Full-Stack Dev">Full-Stack Dev</span>
+                  <span class="form-chip" data-value="Framer / Motion">Framer / Motion</span>
+                  <span class="form-chip" data-value="Consulting">Consulting</span>
+                </div>
+              </div>
+
+              <!-- Budget Chips -->
+              <div class="form-group">
+                <label class="form-label">Estimated Budget</label>
+                <div class="form-chips-group" id="budgetChips">
+                  <span class="form-chip" data-value="< $5k">&lt; $5,000</span>
+                  <span class="form-chip selected" data-value="$5k - $15k">$5,000 - $15,000</span>
+                  <span class="form-chip" data-value="$15k+">$15,000+</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contactMessage" class="form-label">Project Details</label>
+                <textarea id="contactMessage" name="message" class="form-textarea"
+                  placeholder="Tell me about your project, goals, and timeline..." required></textarea>
+              </div>
+
+              <button type="submit" class="form-submit-btn" id="submitContactBtn">
+                <span>Send Message</span>
+              </button>
+
+              <div class="form-status-msg" id="formStatusMsg">
+                Thank you! Your message has been sent successfully. I’ll be in touch within 24 hours.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RETRO-FUTURISTIC HARDWARE COMMAND DECK SECTION (THIBAUT.COOL SIGNATURE CONSOLE) -->
+    <section class="section retro-hardware-section" id="hardwareConsoleSection"
+      aria-label="Interactive Command Console">
+      <div class="container">
+        <div class="section-heading-wrapper" style="text-align: center; margin-inline: auto; max-width: 720px;">
+          <div class="section-tag" style="justify-content: center;">
+            <span class="section-tag-dot"></span>
+            <span>04 // TACTILE COMMAND CONSOLE</span>
+          </div>
+          <h2 class="section-title">Interactive Hardware Terminal</h2>
+          <p class="section-subtitle">
+            An analog retro-futuristic control deck inspired by vintage audio synthesizers and aerospace CRT telemetry.
+            Tap the mechanical keycaps, monitor live radar, and explore direct channels.
+          </p>
+        </div>
+
+        <!-- The Showcase Console Deck (Backlit Studio Pedestal) -->
+        <div class="console-showcase-stage">
+          <div class="console-ambient-glow" aria-hidden="true"></div>
+
+          <div class="retro-console console-hero-version" id="showcaseConsole" role="region"
+            aria-label="Tactile Mechanical Command Console">
+            <!-- Top Row: OLED Status Pill & Sound Dial Toggle -->
+            <div class="console-top-row">
+              <div class="console-oled-screen" title="Status: Available for Freelance & Select Contracts">
+                <span class="oled-status-dot"></span>
+                <span class="oled-text">Available For Freelance</span>
+              </div>
+              <button class="console-dial-btn sound-toggle-btn" aria-label="Toggle mechanical switch audio effects"
+                title="Toggle Mechanical Audio FX">
+                <span class="dial-screw-notch"></span>
+                <span class="dial-led-indicator"></span>
+              </button>
+            </div>
+
+            <!-- Console Deck Body: Keys Tray | Speaker Grille | Bolted Radar Module -->
+            <div class="console-deck-body">
+              <!-- Left: 3-Row Recessed Mechanical Keyboard Deck -->
+              <div class="console-keypad-bay" role="toolbar" aria-label="Tactile Console Shortcuts">
+                <!-- Row 1: HOME (wide), G3 (1u), IG (1u) -->
+                <div class="keypad-row">
+                  <button class="keycap keycap-wide keycap-dark" data-action="home" aria-label="Home (Scroll to top)">
+                    <span class="keycap-top">HOME</span>
+                  </button>
+                  <button class="keycap keycap-unit keycap-pastel-blue" data-action="g3"
+                    aria-label="G3 / GitHub Profile">
+                    <span class="keycap-top">G3</span>
+                  </button>
+                  <button class="keycap keycap-unit keycap-ig-gradient" data-action="ig" aria-label="Instagram Profile">
+                    <span class="keycap-top">IG</span>
+                  </button>
+                </div>
+
+                <!-- Row 2: @ (1u), HIRE ME (wide), X (1u) -->
+                <div class="keypad-row">
+                  <button class="keycap keycap-unit keycap-cream" data-action="email"
+                    aria-label="Copy Direct Email (@)">
+                    <span class="keycap-top">@</span>
+                  </button>
+                  <button class="keycap keycap-wide keycap-dark" data-action="hire"
+                    aria-label="Hire Me (Scroll to Contact)">
+                    <span class="keycap-top">HIRE ME</span>
+                  </button>
+                  <button class="keycap keycap-unit keycap-dark" data-action="x" aria-label="Twitter / X Profile">
+                    <span class="keycap-top">X</span>
+                  </button>
+                </div>
+
+                <!-- Row 3: CALL ME (wide), DB (1u), BH (1u) -->
+                <div class="keypad-row">
+                  <button class="keycap keycap-wide keycap-dark" data-action="call"
+                    aria-label="Call Me (Book Consultation)">
+                    <span class="keycap-top">CALL ME</span>
+                  </button>
+                  <button class="keycap keycap-unit keycap-pink" data-action="dribbble" aria-label="Dribbble (DB)">
+                    <span class="keycap-top">DB</span>
+                  </button>
+                  <button class="keycap keycap-unit keycap-blue" data-action="behance" aria-label="Behance (BH)">
+                    <span class="keycap-top">BH</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Center: Milled Horizontal Speaker / Dissipation Grille -->
+              <div class="console-speaker-grille" aria-hidden="true" title="Audio Heat Dissipation Vent">
+                <div class="grille-slat"></div>
+                <div class="grille-slat"></div>
+                <div class="grille-slat"></div>
+                <div class="grille-slat"></div>
+                <div class="grille-slat"></div>
+                <div class="grille-slat"></div>
+                <div class="grille-slat"></div>
+                <div class="grille-slat"></div>
+                <div class="grille-slat"></div>
+                <div class="grille-slat"></div>
+                <div class="grille-slat"></div>
+                <div class="grille-slat"></div>
+              </div>
+
+              <!-- Right: Bolted Oscilloscope / Radar Module -->
+              <div class="console-radar-module" data-radar="showcase"
+                title="Phosphor Radar Scope (Click to ping sonar)">
+                <!-- 4 Metallic Hex Screws -->
+                <span class="hex-screw screw-tl"></span>
+                <span class="hex-screw screw-tr"></span>
+                <span class="hex-screw screw-bl"></span>
+                <span class="hex-screw screw-br"></span>
+
+                <!-- Knurled Circular Bezel & Phosphor CRT Display -->
+                <div class="radar-bezel-ring">
+                  <div class="radar-crt-screen">
+                    <canvas class="radar-canvas" width="240" height="240"></canvas>
+                    <div class="radar-glass-glare" aria-hidden="true"></div>
+                    <div class="radar-scanlines" aria-hidden="true"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Console Footnote / Spec Label -->
+            <div class="console-footer-meta">
+              <span class="console-serial">MOD. TP-2026 // STEREO TELEMETRY</span>
+              <span class="console-audio-status" id="audioStatusText">AUDIO FX: ON</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- THIBAUT.COOL SIGNATURE FLOATING RETRO CONSOLE DOCK -->
+  <aside class="thibaut-console-dock" id="floatingDock" aria-label="Quick Action Retro Dock">
+    <div class="retro-console console-dock-version" id="dockConsole">
+      <!-- Top Row: OLED Status Pill & Sound Dial Toggle & Minimize/Expand -->
+      <div class="console-top-row">
+        <div class="console-oled-screen" title="Status: Available for Freelance">
+          <span class="oled-status-dot"></span>
+          <span class="oled-text">Available For Freelance</span>
+        </div>
+        <div class="console-top-controls">
+          <button class="console-dial-btn sound-toggle-btn" aria-label="Toggle mechanical switch audio effects"
+            title="Toggle Mechanical Audio FX">
+            <span class="dial-screw-notch"></span>
+            <span class="dial-led-indicator"></span>
+          </button>
+          <button class="console-dock-collapse-btn" id="dockCollapseBtn" aria-label="Minimize console dock"
+            title="Minimize / Expand Dock">
+            <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5">
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Console Body: Keys Tray | Speaker Grille | Bolted Radar Module -->
+      <div class="console-deck-body">
+        <!-- Left: 3-Row Recessed Mechanical Keyboard Deck -->
+        <div class="console-keypad-bay" role="toolbar" aria-label="Tactile Shortcuts">
+          <!-- Row 1: HOME (wide), G3 (1u), IG (1u) -->
+          <div class="keypad-row">
+            <button class="keycap keycap-wide keycap-dark" data-action="home" aria-label="Home">
+              <span class="keycap-top">HOME</span>
+            </button>
+            <button class="keycap keycap-unit keycap-pastel-blue" data-action="g3" aria-label="G3 / GitHub">
+              <span class="keycap-top">G3</span>
+            </button>
+            <button class="keycap keycap-unit keycap-ig-gradient" data-action="ig" aria-label="Instagram">
+              <span class="keycap-top">IG</span>
+            </button>
+          </div>
+
+          <!-- Row 2: @ (1u), HIRE ME (wide), X (1u) -->
+          <div class="keypad-row">
+            <button class="keycap keycap-unit keycap-cream" data-action="email" aria-label="Copy Email">
+              <span class="keycap-top">@</span>
+            </button>
+            <button class="keycap keycap-wide keycap-dark" data-action="hire" aria-label="Hire Me">
+              <span class="keycap-top">HIRE ME</span>
+            </button>
+            <button class="keycap keycap-unit keycap-dark" data-action="x" aria-label="Twitter / X">
+              <span class="keycap-top">X</span>
+            </button>
+          </div>
+
+          <!-- Row 3: CALL ME (wide), DB (1u), BH (1u) -->
+          <div class="keypad-row">
+            <button class="keycap keycap-wide keycap-dark" data-action="call" aria-label="Call Me">
+              <span class="keycap-top">CALL ME</span>
+            </button>
+            <button class="keycap keycap-unit keycap-pink" data-action="dribbble" aria-label="Dribbble">
+              <span class="keycap-top">DB</span>
+            </button>
+            <button class="keycap keycap-unit keycap-blue" data-action="behance" aria-label="Behance">
+              <span class="keycap-top">BH</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Center: Milled Speaker Grille -->
+        <div class="console-speaker-grille" aria-hidden="true">
+          <div class="grille-slat"></div>
+          <div class="grille-slat"></div>
+          <div class="grille-slat"></div>
+          <div class="grille-slat"></div>
+          <div class="grille-slat"></div>
+          <div class="grille-slat"></div>
+          <div class="grille-slat"></div>
+          <div class="grille-slat"></div>
+          <div class="grille-slat"></div>
+          <div class="grille-slat"></div>
+          <div class="grille-slat"></div>
+          <div class="grille-slat"></div>
+        </div>
+
+        <!-- Right: Bolted Oscilloscope / Radar Module -->
+        <div class="console-radar-module" data-radar="dock" title="Radar Scope (Click to ping sonar)">
+          <span class="hex-screw screw-tl"></span>
+          <span class="hex-screw screw-tr"></span>
+          <span class="hex-screw screw-bl"></span>
+          <span class="hex-screw screw-br"></span>
+
+          <div class="radar-bezel-ring">
+            <div class="radar-crt-screen">
+              <canvas class="radar-canvas" width="180" height="180"></canvas>
+              <div class="radar-glass-glare" aria-hidden="true"></div>
+              <div class="radar-scanlines" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top-row">
+        <div class="footer-brand">AADEET PATALIYA</div>
+        <a href="#hero" class="footer-back-to-top" id="backToTopBtn">
+          <span>Back to Top</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M12 19V5M5 12l7-7 7 7" />
+          </svg>
+        </a>
+      </div>
+
+      <div class="footer-bottom-row">
+        <div>&copy; <span id="currentYear">2026</span> Aadeet Pataliya. All rights reserved.</div>
+        <div class="footer-nav-links">
+          <a href="privacy.html" class="footer-nav-link">Privacy Policy</a>
+          <span class="footer-nav-sep">&bull;</span>
+          <a href="terms.html" class="footer-nav-link">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CASE STUDY & RESUME MODAL -->
+  <div class="modal-overlay" id="infoModal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-container">
+      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close modal">&times;</button>
+      <div class="modal-content-area" id="modalContentArea">
+        <!-- Injected via JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- JavaScript Application Entry -->
+  <script src="js/app.js"></script>
+</body>
+
+</html>
