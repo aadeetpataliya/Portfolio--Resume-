@@ -1,13 +1,22 @@
 {
-  "name": " ",
+  "name": "aadeet-pataliya-portfolio",
   "version": "0.0.1",
-  "description": "",
+  "description": "Personal portfolio and interactive résumé website for Aadeet Pataliya, featuring a tactile hardware command console, phosphor radar scopes, filterable project case studies, and automated GitHub Pages deployment.",
+  "homepage": "https://aadeetpataliya.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aadeetpataliya/Portfolio--Resume-.git"
+  },
   "private": true,
   "keywords": [
-    ""
+    "portfolio",
+    "resume",
+    "aadeet-pataliya",
+    "web-development",
+    "webpack"
   ],
-  "license": "",
-  "author": "",
+  "license": "UNLICENSED",
+  "author": "Aadeet Pataliya <aadeetpataliyab@gmail.com>",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "webpack serve --open --config webpack.config.dev.js",
